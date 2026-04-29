@@ -649,6 +649,68 @@ ferm2=['at', 'qoyun', 'inek', 'inek', 'qoyun'];
 
 
 
+# def qiymet(*args):
+#     result= (args[0]-args[1])/args[0]*100;
+#     return f"qiymet {result}% azalmisdir"
+# print(qiymet(100,20))
+
+
+# def boyuy_kiciy(*args):
+#     boyuk=max(args)
+#     kicik=min(args)
+#     return boyuk-kicik
+# print(boyuy_kiciy(*[2,3,4,5,6,7]))
+
+
+
+# from num2words import num2words
+
+# print(num2words(42, lang='az'))  
+# print(num2words(100, lang='en'))
+
+
+
+# def ters(*args):
+#     result=0
+#     for i in args:
+#         tersh=int(str(i)[::-1])
+#         result+=tersh
+#     return result
+# print(ters(300,500,100))
+
+
+
+# F=lambda m,a:m*a;
+
+# print(F(5,4))
+
+# a=lambda v,t:v/t if v==10 and t==5 else "duzgun reqem gir"
+
+# print(a(10,5))
+
+# Rz=lambda *args:sum(args)
+
+# print(Rz(1,2,3,4,5,6))
+
+# s=lambda a,t:(a*t**2)/2
+
+# print(s(5,2))
+
+e=lambda m,g,h:m*g*h
+print(e(1,2,3))
+
+
+v=lambda s,t:s/t
+w=lambda F,s:F*s
+T=lambda f:1/f
+E=lambda m,v:(m*v**2)/2
+p=lambda f,s:f/s
+    
+
+
+
+
+
 
 
 
